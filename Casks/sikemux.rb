@@ -1,6 +1,6 @@
 cask "sikemux" do
-  version "0.6.7"
-  sha256 "db42dbb6e8e0703770facf06c8fb2cf6203960186d860e6dbb426f483024536e"
+  version "0.6.8"
+  sha256 "c5cb1383d96a272c9353d2c6019657ff0497f6920aa0bd47e492e0590bedb12e"
 
   url "https://github.com/nodelike/sikemux/releases/download/v#{version}/Sikemux_#{version}_aarch64.dmg"
   name "Sikemux"
